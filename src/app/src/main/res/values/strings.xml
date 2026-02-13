@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Capacity Control</string>
+    <string name="map">Map</string>
+    <string name="metrics">Metrics</string>
+    <string name="log">Logs</string>
+
+    <string name="north">North</string>
+    <string name="south">South</string>
+    <string name="east">East</string>
+    <string name="west">West</string>
+
+    <string name="A">A</string>
+    <string name="B">B</string>
+    <string name="C">C</string>
+
+    <string name="blue">Blue</string>
+    <string name="multicolor">Multicolor</string>
+    <string name="red">Red</string>
+    <string name="green">Green</string>
+    <string name="black">Black</string>
+    <string name="white">White</string>
+
+    <string name="status_accepted">Accepted</string>
+    <string name="status_denied">Denied</string>
+
+    <string name="status_connected">Connected</string>
+    <string name="status_processing">Connected - Processing</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_reconnecting">Reconnecting</string>
+
+    <string name="total_processed">Total processed</string>
+    <string name="distance_mediumship">Mediumship distance</string>
+    <string name="used_percentage">Used percentage</string>
+    <string name="gate_name">Gate: %1s</string>
+
+    <string name="log_feed">Logs feed</string>
+    <string name="log_description">Gate: %1s | Block: %2s | Distance: %3d m</string>
+
+</resources>
